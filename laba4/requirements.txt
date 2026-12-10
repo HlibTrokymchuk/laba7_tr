@@ -1,0 +1,10 @@
+requests
+colorama
+tabulate
+qrcode[pil]
+Pillow
+python-slugify
+validators
+pyfiglet
+emoji
+Faker
